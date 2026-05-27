@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0a5c91"/><stop offset="0.55" stop-color="#72b5d8"/><stop offset="1" stop-color="#f1d2a2"/></linearGradient></defs>
+  <rect width="800" height="520" fill="url(#b)"/>
+  <path d="M0 330 C155 270, 270 360, 430 300 C575 245, 675 330, 800 290 L800 520 L0 520 Z" fill="#06334d" opacity="0.8"/>
+  <path d="M0 385 C190 320, 340 450, 550 360 C665 315, 725 390, 800 360 L800 520 L0 520 Z" fill="#0b1b28" opacity="0.65"/>
+  <circle cx="640" cy="120" r="58" fill="#f7e2a6" opacity="0.8"/>
+  <text x="40" y="480" fill="white" font-family="Arial" font-size="36" font-weight="bold">Kék horizont</text>
+</svg>

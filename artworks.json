@@ -1,0 +1,74 @@
+[
+    {
+        "title": "Arany fények",
+        "artist": "Kiss Péter",
+        "year": 2021,
+        "category": "Festmény",
+        "price": 145000,
+        "image": "images/artwork-painting.svg",
+        "available": true
+    },
+    {
+        "title": "Városi ritmus",
+        "artist": "Nagy Anna",
+        "year": 2020,
+        "category": "Fotó",
+        "price": 85000,
+        "image": "images/artwork-photo.svg",
+        "available": true
+    },
+    {
+        "title": "Forma és csend",
+        "artist": "Tóth Márk",
+        "year": 2019,
+        "category": "Szobor",
+        "price": 260000,
+        "image": "images/artwork-sculpture.svg",
+        "available": false
+    },
+    {
+        "title": "Digitális álom",
+        "artist": "Szabó Lili",
+        "year": 2023,
+        "category": "Digitális művészet",
+        "price": 175000,
+        "image": "images/artwork-digital.svg",
+        "available": true
+    },
+    {
+        "title": "Kék horizont",
+        "artist": "Varga Dóra",
+        "year": 2022,
+        "category": "Festmény",
+        "price": 132000,
+        "image": "images/artwork-painting-2.svg",
+        "available": true
+    },
+    {
+        "title": "Régi utcák",
+        "artist": "Horváth Gábor",
+        "year": 2018,
+        "category": "Fotó",
+        "price": 72000,
+        "image": "images/artwork-photo-2.svg",
+        "available": false
+    },
+    {
+        "title": "Fénykapu",
+        "artist": "Molnár Ádám",
+        "year": 2024,
+        "category": "Digitális művészet",
+        "price": 198000,
+        "image": "images/artwork-digital-2.svg",
+        "available": true
+    },
+    {
+        "title": "Egyensúly",
+        "artist": "Farkas Júlia",
+        "year": 2021,
+        "category": "Szobor",
+        "price": 310000,
+        "image": "images/artwork-sculpture-2.svg",
+        "available": true
+    }
+]

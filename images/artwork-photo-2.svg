@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#cabca9"/>
+  <path d="M80 430 L230 130 H310 L245 430 Z" fill="#6a5845"/>
+  <path d="M360 430 L440 90 H530 L575 430 Z" fill="#8d7254"/>
+  <path d="M0 430 H800 V520 H0 Z" fill="#30261e"/>
+  <path d="M0 260 C130 210, 190 255, 310 220 C455 175, 550 245, 800 185" stroke="#fff1d0" stroke-width="18" fill="none" opacity="0.45"/>
+  <text x="40" y="480" fill="white" font-family="Arial" font-size="36" font-weight="bold">Régi utcák</text>
+</svg>

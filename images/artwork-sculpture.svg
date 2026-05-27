@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8d4cc"/><stop offset="1" stop-color="#837d73"/></linearGradient></defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <ellipse cx="400" cy="440" rx="250" ry="42" fill="#2f2f2f" opacity="0.28"/>
+  <path d="M370 420 C265 335, 330 250, 410 210 C515 160, 475 95, 405 75 C560 90, 640 215, 535 325 C480 382, 520 425, 610 440 Z" fill="#eeeeee" opacity="0.9"/>
+  <path d="M350 420 C290 330, 350 280, 410 240 C475 195, 440 135, 395 100" fill="none" stroke="#5b5b5b" stroke-width="18" opacity="0.45"/>
+  <rect x="275" y="435" width="250" height="45" rx="6" fill="#3b332b"/>
+  <text x="40" y="480" fill="white" font-family="Arial" font-size="36" font-weight="bold">Forma és csend</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15182e"/><stop offset="0.5" stop-color="#4e2d86"/><stop offset="1" stop-color="#0bb4a5"/></linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#d)"/>
+  <circle cx="400" cy="250" r="150" fill="none" stroke="#f2c36b" stroke-width="18" opacity="0.8"/>
+  <circle cx="400" cy="250" r="82" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.65"/>
+  <path d="M120 260 H680 M400 60 V455 M205 115 L595 405 M595 115 L205 405" stroke="#fff" stroke-width="4" opacity="0.22"/>
+  <text x="40" y="480" fill="white" font-family="Arial" font-size="36" font-weight="bold">Digitális álom</text>
+</svg>

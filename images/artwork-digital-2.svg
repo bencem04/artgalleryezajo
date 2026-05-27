@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs><radialGradient id="r" cx="50%" cy="45%" r="60%"><stop stop-color="#f5d77b"/><stop offset="0.42" stop-color="#aa55ff"/><stop offset="1" stop-color="#111827"/></radialGradient></defs>
+  <rect width="800" height="520" fill="url(#r)"/>
+  <rect x="250" y="95" width="300" height="320" rx="150" fill="none" stroke="#ffffff" stroke-width="18" opacity="0.8"/>
+  <rect x="315" y="160" width="170" height="190" rx="85" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.45"/>
+  <path d="M400 0 V520 M0 260 H800" stroke="#fff" stroke-width="3" opacity="0.18"/>
+  <text x="40" y="480" fill="white" font-family="Arial" font-size="36" font-weight="bold">Fénykapu</text>
+</svg>

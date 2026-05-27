@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <!-- Karakterkódolás: magyar ékezetes betűk helyes megjelenítése -->
+    <meta charset="UTF-8">
+
+    <!-- Reszponzív működéshez szükséges beállítás: mobilon is megfelelő méretezés -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- A böngészőfülön megjelenő cím -->
+    <title>ArtGallery - Galéria weboldal</title>
+
+    <!-- Külső CSS fájl csatolása -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVIGÁCIÓS SÁV ===================== -->
+    <!-- A fejléc tartalmazza a logót, a galéria nevét és a menüpontokat. -->
+    <nav class="navbar">
+        <!-- Bal oldali logó és név -->
+        <a href="#" class="logo" aria-label="ArtGallery kezdőlap">
+            <span class="logo-icon">🎨</span>
+            <span>ArtGallery</span>
+        </a>
+
+        <!-- Menüpontok nagyobb kijelzőkön -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Kezdőlap</a></li>
+            <li><a href="#exhibitions">Kiállítások</a></li>
+            <li><a href="#artists">Művészek</a></li>
+            <li><a href="#contact">Kapcsolat</a></li>
+        </ul>
+
+        <!-- Hamburger ikon mobilnézethez. A JavaScript erre kattintva nyitja/zárja a menüt. -->
+        <button class="hamburger" id="hamburger" aria-label="Menü megnyitása">
+            ☰
+        </button>
+    </nav>
+
+    <!-- ===================== HERO / KEZDŐ SZEKCIÓ ===================== -->
+    <!-- Nagy látványos kezdő rész háttérképpel, címmel, alcímmel és gombbal. -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Fedezd fel a művészet világát!</h1>
+            <p>Kortárs alkotások, különleges kiállítások, inspiráló terek.</p>
+            <a href="#exhibitions" class="hero-button">Kiállítások megtekintése</a>
+        </div>
+    </header>
+
+    <!-- ===================== INFORMÁCIÓS KÁRTYÁK ===================== -->
+    <!-- A hero alatt 3 rövid információs kártya jelenik meg. -->
+    <section class="info-section" aria-label="Galéria információk">
+        <article class="info-card">
+            <div class="info-icon">🖼️</div>
+            <h2>Modern kiállítások</h2>
+            <p>Friss, látványos és gondolatébresztő alkotások egy helyen.</p>
+        </article>
+
+        <article class="info-card">
+            <div class="info-icon">👩‍🎨</div>
+            <h2>Kortárs művészek</h2>
+            <p>Ismerd meg a jelenkor izgalmas alkotóit és műveiket.</p>
+        </article>
+
+        <article class="info-card">
+            <div class="info-icon">🌐</div>
+            <h2>Online galéria</h2>
+            <p>Böngéssz digitális formában, kényelmesen bárhonnan.</p>
+        </article>
+    </section>
+
+    <!-- ===================== ALKOTÁSOK ÉS KATEGÓRIASZŰRŐ ===================== -->
+    <!-- Ebben a részben jelennek meg a JSON fájlból betöltött műalkotások. -->
+    <main class="artworks-section" id="exhibitions">
+        <div class="section-header">
+            <p class="section-label">Kiállított művek</p>
+            <h2>Műalkotások galériája</h2>
+            <p>Válassz kategóriát, és nézd meg az elérhető alkotásokat.</p>
+        </div>
+
+        <!-- Kategóriaszűrő gombok. A JavaScript ezek alapján szűri a kártyákat. -->
+        <div class="filter-buttons" aria-label="Kategóriaszűrő">
+            <button class="filter-btn active" data-category="Összes">Összes</button>
+            <button class="filter-btn" data-category="Festmény">Festmény</button>
+            <button class="filter-btn" data-category="Szobor">Szobor</button>
+            <button class="filter-btn" data-category="Fotó">Fotó</button>
+            <button class="filter-btn" data-category="Digitális művészet">Digitális művészet</button>
+        </div>
+
+        <!-- Ide kerülnek be JavaScriptből az alkotás-kártyák. -->
+        <section class="gallery-grid" id="galleryGrid" aria-label="Műalkotások listája"></section>
+    </main>
+
+    <!-- ===================== MŰVÉSZEK SZEKCIÓ ===================== -->
+    <!-- Egyszerű plusz szekció, hogy a menüpont működjön. -->
+    <section class="simple-section" id="artists">
+        <h2>Művészek</h2>
+        <p>Galériánkban festők, fotósok, szobrászok és digitális alkotók munkái is megtalálhatók.</p>
+    </section>
+
+    <!-- ===================== KAPCSOLAT SZEKCIÓ ===================== -->
+    <!-- Egyszerű kapcsolat rész, hogy a menüpont működjön. -->
+    <section class="simple-section contact" id="contact">
+        <h2>Kapcsolat</h2>
+        <p>Email: info@artgallery.hu</p>
+        <p>Telefon: +36 30 123 4567</p>
+    </section>
+
+    <!-- ===================== LÁBLÉC ===================== -->
+    <footer class="footer">
+        <p>&copy; 2026 ArtGallery - Minden jog fenntartva.</p>
+    </footer>
+
+    <!-- Külső JavaScript fájl csatolása. A body végén van, hogy a HTML elemek előbb betöltődjenek. -->
+    <script src="script.js"></script>
+</body>
+</html>
